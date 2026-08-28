@@ -43,7 +43,6 @@ android/
 ios/
 
 .DS_Store
-.env
 
 # IDE / Tools
 .claude/
@@ -84,7 +83,6 @@ load-tests/reports/*
 !load-tests/reports/.gitkeep
 
 # VS Code
-.vscode/settings.json
 !.vscode/extensions.json
 
 # React Native
@@ -145,3 +143,7 @@ e2e/artifacts/
 e2e/screenshots/
 *.snap.orig
 .jest-cache/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
